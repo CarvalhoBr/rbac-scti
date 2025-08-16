@@ -1,0 +1,7 @@
+node_modules
+dist
+.env
+*.sqlite
+
+intro.md
+roteiro-teorico.md
